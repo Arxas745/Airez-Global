@@ -1,0 +1,31 @@
+# Airez Travel Planner - Local Edition
+
+## Gereksinimler
+- Python 3.8+
+- PyQt5
+- pytest (testler için)
+
+## Kurulum
+1. Sanal ortam oluşturun:
+   python -m venv venv
+   source venv/bin/activate (Linux/macOS) veya venv\Scripts\activate (Windows)
+
+2. Gerekli paketleri yükleyin:
+   pip install PyQt5 pytest
+
+## Çalıştırma
+- GUI:
+  python airez_gui.py
+
+- Testler:
+  pytest test_airez.py -q
+
+## Veri kalıcılığı
+- Uygulama `airez_data.json` dosyasına verileri kaydeder.
+- Uygulama başlarken bu dosya varsa yüklenir.
+
+## Kısa kullanım
+- Giriş: admin / 1234 veya calisan / 0000
+- Hub: KPI'lar, hızlı eylemler ve son aktiviteler
+- Müşteri: ekle, sil, filtrele
+- Paket: paket oluştur, rota ekle

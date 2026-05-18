@@ -422,9 +422,9 @@ class AirezApp(QMainWindow):
         lay = QGridLayout(merkez_widget)
         lay.setSpacing(30)
         
-        self.btn_mus = HubButon("👥", "Müşteri Yönetimi", "VIP tanımları ve arama", lambda: self.sayfa_degis(1), self)
-        self.btn_paket = HubButon("🧳", "Rota & Planlama", "Paket oluştur ve takvime işle", lambda: self.sayfa_degis(2), self)
-        self.btn_finans = HubButon("💰", "Finans & Rapor", "Ciro analizleri", lambda: self.sayfa_degis(3), self)
+        self.btn_mus = HubButon("", "Müşteri Yönetimi", "VIP tanımları ve arama", lambda: self.sayfa_degis(1), self)
+        self.btn_paket = HubButon("", "Rota & Planlama", "Paket oluştur ve takvime işle", lambda: self.sayfa_degis(2), self)
+        self.btn_finans = HubButon("", "Finans & Rapor", "Ciro analizleri", lambda: self.sayfa_degis(3), self)
         
         self.hub_butonlar.extend([self.btn_mus, self.btn_paket, self.btn_finans])
         
